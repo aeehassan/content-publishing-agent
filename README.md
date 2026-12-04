@@ -48,6 +48,7 @@ One **content request** has many **sources** and many **article drafts**. Each s
 > - A short article becomes 1 chunk. A long one becomes many.
 > - If all sources fit in one prompt: skip the search and send everything. Nothing is left out.
 > - If they're too long: send the best chunk of every relevant source first, then fill the remaining space with the next best chunks overall. No relevant source is left out, short or long.
+> - `match_source_chunks` finds the closest chunks to a question. `best_chunk_per_source` returns the best chunk of every relevant source
 
 **4. `article_drafts`** (the article options)
 - `id`, `request_id`, `option_number` (1, 2, 3)
